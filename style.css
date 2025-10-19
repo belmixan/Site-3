@@ -1,0 +1,40 @@
+body {
+    background: url("4.gif");
+    background-size: cover;
+    padding: 12% 25%;
+}
+
+form input, form label, form a, form button{
+    display: block;
+}
+
+form {
+    background: #FFFFFF42;
+    backdrop-filter: blur(12px);
+    color: black;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    border: 0;
+    background: #FFFFFFA6;
+    height: 25px;
+}
+
+button {
+    margin: 0 auto;
+}
+
+a {
+    text-align: right;
+}
+
+.reg {
+    text-align: center;
+}
